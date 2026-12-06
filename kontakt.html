@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow"><!-- Testversion: nicht in Suchmaschinen anzeigen -->
+  <title>Kontakt & Angebotsanfrage | Sam Winkler Fotografie</title>
+  <meta name="description" content="Angebot anfragen bei Sam Winkler Fotografie.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-seite="kontakt">
+
+  <main>
+    <header class="seitenkopf">
+      <div class="container">
+        <span class="kicker">Kontakt</span>
+        <h1>Angebot anfragen</h1>
+        <p>Erzähl mir kurz von deinem Vorhaben. Ich melde mich in der Regel innerhalb von 48 Stunden mit einem unverbindlichen Angebot.</p>
+      </div>
+    </header>
+
+    <section class="container kontakt">
+      <form class="formular" id="kontakt-formular" novalidate>
+        <div class="feld">
+          <label for="name">Name <span class="pflicht">*</span></label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="feld">
+          <label for="firma">Firma (optional)</label>
+          <input id="firma" name="firma" type="text" autocomplete="organization">
+        </div>
+        <div class="feld">
+          <label for="email">E-Mail <span class="pflicht">*</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="feld">
+          <label for="telefon">Telefon (optional)</label>
+          <input id="telefon" name="telefon" type="tel" autocomplete="tel">
+        </div>
+        <div class="feld">
+          <label for="bereich">Bereich <span class="pflicht">*</span></label>
+          <select id="bereich" name="bereich" required></select>
+        </div>
+        <div class="feld">
+          <label for="datum">Wunschtermin (optional)</label>
+          <input id="datum" name="datum" type="date">
+        </div>
+        <div class="feld feld--breit">
+          <label for="nachricht">Deine Nachricht <span class="pflicht">*</span></label>
+          <textarea id="nachricht" name="nachricht" required placeholder="Worum geht es? Ort, Umfang, besondere Wünsche …"></textarea>
+        </div>
+        <label class="zustimmung">
+          <input type="checkbox" required>
+          <span>Ich habe die <a href="datenschutz.html" target="_blank">Datenschutzerklärung</a> gelesen und bin mit der Verarbeitung meiner Angaben zur Beantwortung der Anfrage einverstanden. <span class="pflicht">*</span></span>
+        </label>
+        <div class="formular__ende">
+          <button class="button button--blau" type="submit">Anfrage senden</button>
+          <small>* Pflichtfelder</small>
+        </div>
+        <div class="meldung" id="kontakt-meldung" role="status" hidden></div>
+      </form>
+
+      <aside class="kontakt-info">
+        <h2>Direkter Kontakt</h2>
+        <p style="color: rgba(237,227,223,.78)">Du möchtest lieber anrufen oder schreiben? Ich freue mich auf dich.</p>
+        <dl>
+          <dt>E-Mail</dt><dd><a href="mailto:sam.winkler.fotografie@gmail.com">sam.winkler.fotografie@gmail.com</a></dd>
+          <dt>Telefon</dt><dd><a href="tel:+491573989509">0157 3989509</a></dd>
+          <dt>Standort</dt><dd>93073 Neutraubling</dd>
+          <dt>Social Media</dt><dd><div data-social="kompakt"></div></dd>
+        </dl>
+      </aside>
+    </section>
+  </main>
+
+  <script src="assets/js/daten.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

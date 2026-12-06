@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12163f"/><stop offset=".62" stop-color="#2b3178"/><stop offset="1" stop-color="#3d3f7a"/></linearGradient>
+<radialGradient id="sun" cx=".68" cy=".58" r=".42"><stop offset="0" stop-color="#e59655" stop-opacity=".85"/><stop offset=".35" stop-color="#e59655" stop-opacity=".25"/><stop offset="1" stop-color="#e59655" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1920" height="1080" fill="url(#sky)"/>
+<rect width="1920" height="1080" fill="url(#sun)"/>
+<circle cx="1305" cy="610" r="70" fill="#f0b37f" fill-opacity=".9"/>
+<path d="M0 760 L260 600 L470 700 L760 520 L1010 690 L1290 560 L1560 700 L1760 610 L1920 680 L1920 1080 L0 1080Z" fill="#1f2462" fill-opacity=".85"/>
+<path d="M0 860 L340 730 L620 820 L900 700 L1210 840 L1500 760 L1920 850 L1920 1080 L0 1080Z" fill="#161a4d"/>
+<path d="M0 960 L420 880 L860 950 L1300 890 L1920 960 L1920 1080 L0 1080Z" fill="#0f1236"/>
+<text x="1880" y="1050" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="18" letter-spacing="6" fill="#ede3df" fill-opacity=".4">PLATZHALTER TITELBILD</text>
+</svg>

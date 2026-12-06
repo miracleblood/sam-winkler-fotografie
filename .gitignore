@@ -1,0 +1,20 @@
+# Nur die Website selbst wird zu GitHub hochgeladen.
+# Originalfotos, interne Einstellungen und Hilfsdateien bleiben privat auf diesem Computer.
+
+# Interne Einstellungen (Vorschau-Server, Berechtigungen)
+.claude/
+
+# Original-Bilderordner – auf der Website werden nur die verkleinerten Kopien verwendet
+assets/img/*
+!assets/img/galerie/
+!assets/img/hero/
+!assets/img/person/
+!assets/img/platzhalter/
+!assets/img/logo-icon.png
+!assets/img/logo-hell.png
+!assets/img/logo.png
+
+# Systemdateien
+Thumbs.db
+desktop.ini
+.DS_Store

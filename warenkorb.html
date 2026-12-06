@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Warenkorb | Sam Winkler Fotografie</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-seite="warenkorb">
+
+  <main>
+    <header class="seitenkopf">
+      <div class="container">
+        <span class="kicker">Shop</span>
+        <h1>Warenkorb</h1>
+      </div>
+    </header>
+
+    <section class="container warenkorb">
+      <div id="wk-liste"></div>
+
+      <aside class="kasse" id="kasse" aria-label="Bestellübersicht">
+        <h2>Übersicht</h2>
+        <div class="kasse__zeile"><span>Zwischensumme</span><span id="wk-zwischensumme">–</span></div>
+        <div class="kasse__zeile"><span>Versand</span><span id="wk-versand">–</span></div>
+        <div class="kasse__zeile kasse__zeile--gesamt"><span>Gesamt</span><span id="wk-gesamt">–</span></div>
+        <p class="kasse__notiz">Alle Preise inkl. 19 % MwSt. Versandkostenfrei ab 150 €. <a href="agb.html">Versand & Lieferung</a></p>
+
+        <label class="zustimmung">
+          <input type="checkbox" required>
+          <span>Ich habe die <a href="datenschutz.html" target="_blank">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Daten zur Abwicklung der Bestellung zu.</span>
+        </label>
+        <label class="zustimmung">
+          <input type="checkbox" required>
+          <span>Ich akzeptiere die <a href="agb.html" target="_blank">AGB</a> und habe die <a href="widerruf.html" target="_blank">Widerrufsbelehrung</a> zur Kenntnis genommen.</span>
+        </label>
+
+        <button class="paypal-knopf" id="paypal" type="button" disabled>Zahlungspflichtig bestellen mit <span>PayPal</span></button>
+        <div class="meldung" id="kasse-meldung" role="status" hidden></div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="assets/js/daten.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
